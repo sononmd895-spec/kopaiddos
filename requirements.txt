@@ -1,0 +1,6 @@
+telethon==1.34.0
+pygithub
+colorama
+requests
+cryptg
+python-socks[asyncio]
